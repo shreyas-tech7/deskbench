@@ -147,6 +147,30 @@ The free presets are `--provider groq` and `--provider openrouter`, which read `
 
 To add a fourth business, follow [docs/ADD_A_DOMAIN.md](docs/ADD_A_DOMAIN.md).
 
+### Environment variables
+
+Names only. Copy `.env.example` to `.env`. The offline benchmark needs none of them.
+
+- `GROQ_API_KEY`: record mode with `--provider groq`.
+- `OPENROUTER_API_KEY`: record mode with `--provider openrouter`.
+- Any name you pass to `--key-env` for your own endpoint.
+
+Record mode stops before any request if the key is not set.
+
+### Deploy
+
+There is nothing to deploy. deskbench is a command line tool and a set of results. GitHub Actions runs CI on every push and pull request. See [RUNBOOK.md](RUNBOOK.md) and [SCOPE.md](SCOPE.md).
+
+### Folder map
+
+- `src/deskbench/`: the package. `cli.py` is the entry point.
+- `src/deskbench/domains/`: one folder per business with its policy, seed data, tasks and tools.
+- `src/deskbench/agents/`: scripted oracles and the LLM agent.
+- `tests/`: the offline test suite.
+- `results/`: result files behind the tables above.
+- `docs/`: report, demo, guides and build notes.
+- `evals/cases.jsonl`: expected behaviour cases for the agent loop and the dispatcher.
+
 ## Limits
 
 - No language model has run yet. Every number above comes from scripted agents. They prove that the tasks can be solved and that the scorer catches rule breaks. They say nothing about any model.

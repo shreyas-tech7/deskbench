@@ -2,7 +2,7 @@
 
 **What:** a benchmark for customer-support agents on three invented small businesses. Each domain has a written policy, a seeded SQLite database and 9 or 10 tools. A scripted customer hides facts until the agent asks. The final database state, the ticket outcome and a policy check on every tool call decide the score. pass^k measures reliability over repeated trials.
 
-**Status:** see `PROGRESS.md`. Brief: `docs/build/BUILD_PROMPT.md`.
+**Status:** Maintain. Finished portfolio piece, merged to `main`, CI green. Details in `PROGRESS.md`. Brief: `docs/build/BUILD_PROMPT.md`.
 
 **Stack:** Python 3.11+, standard library only (`sqlite3`, `urllib`), pytest and ruff for dev.
 
@@ -36,3 +36,7 @@ superpowers TDD, systematic-debugging, verification-before-completion. ponytail 
 ## Do not read
 
 `.venv/`, `results/runs/` (large trial files), `fixtures/` (raw model responses), `docs/build/BUILD_PROMPT.md` unless you need the brief.
+
+## Next work
+
+Record the LLM agent when a free key exists, then run `deskbench readme`. RUNBOOK.md covers operations. SCOPE.md covers what agents may do.
