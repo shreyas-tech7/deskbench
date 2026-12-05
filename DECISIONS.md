@@ -1,5 +1,19 @@
 # Decisions
 
+Newest numbered entry on top, right after the --- line. Older one-line notes follow the entries.
+
+---
+
+## D-001: December 2026 cleanup
+- Date: 2026-12-02
+- Status: Accepted
+- Decision: December 2026 cleanup: standard files, CI checks, fixes listed in PR.
+- Why: Every project gets the same agent rules, runbook, scope, env names and safety checks, so any agent can pick it up.
+- Options we skipped: Blocking tools on a policy break in the dispatcher, because the benchmark has to see the break to score it.
+- Undo cost: low. Revert the merge commit.
+
+## Older one-line notes
+
 - 2026-11-21 Name: `deskbench`. PyPI and npm both answer 404 for `deskbench` and `supportbench` (checked 2026-11-21). The repo name matches, so no rename.
 - 2026-11-21 Branch: the system allows pushes only to `claude/project-thread-6e5u85`, so I build there instead of `claude/build-deskbench` (session brief rule 11).
 - 2026-11-21 Plan: wrote `docs/PLAN.md` in the writing-plans layout by hand, with no question rounds, to save tokens. The brief is the spec.
